@@ -1,14 +1,20 @@
-# jerinjosevlh.github.io
+# Jerin Jose: portfolio
 
-Personal portfolio, built with plain HTML, CSS and JavaScript (no framework, no build step).
+Personal site of Jerin Jose, software engineer (backend). It's a static page with no build step, hosted on GitHub Pages at https://jerinjosevlh.github.io.
 
-- `index.html` – page shell
-- `js/data/` – content (edit `profile.js` to change what the page shows)
-- `js/components/` – one function per piece of the page, each returning HTML
-- `js/behaviors/` – interactivity (menus, mobile layout switch, …)
-- `css/` – styles; `css/portfolio.css` holds site-specific tweaks
+- `index.html`: all content. Search for `EDIT` to find each section (contact links, bio, story, experience, skills, blogs).
+- `styles.css`: the page styles. Additions for this site are at the bottom.
+- `script.js`: the Bio Default/Long switch and the live "years and months" count in Experience (calculated from `data-since="YYYY-MM"`).
+- `favicon.svg`: the browser-tab icon.
 
-To preview locally: `python3 -m http.server 3000` and open http://localhost:3000.
+The painting on the right is an inline SVG of Kottayam, Kerala, inside `<aside class="home-visual">`. Hover over it and the clouds drift and the palms sway.
 
-Pushing to `main` deploys to GitHub Pages via `.github/workflows/pages.yml`.
-The previous Next.js version of the site is on the `nextjs-site` branch.
+Layout and base styles are adapted from [leerob.com](https://leerob.com).
+
+## Preview locally
+```
+python3 -m http.server 8000   # then open http://localhost:8000
+```
+
+## Publish changes
+Commit and push to `main`; GitHub Pages redeploys in about a minute.
