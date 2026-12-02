@@ -11,7 +11,7 @@ document.querySelectorAll('.bio-toggle-options button').forEach(function (btn) {
   });
 });
 
-// Experience durations: "Nov 2024 – Present · 2 yrs 2 mos", counted like LinkedIn
+// Experience durations: "Mar 2026 – Present · 10 mos", counted like LinkedIn
 // (start month and current month both included). Reads data-since="YYYY-MM".
 document.querySelectorAll('[data-since]').forEach(function (el) {
   var parts = el.dataset.since.split('-');
