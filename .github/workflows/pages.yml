@@ -26,6 +26,10 @@ jobs:
       url: ${{ steps.deployment.outputs.page_url }}
     steps:
       - uses: actions/checkout@v4
+      # Cache-busting: GitHub Pages caches files for 10 minutes, so give the CSS/JS
+      # a new URL on every deploy (styles.css?v=dev -> styles.css?v=<commit>).
+      - name: Version CSS and JS with the commit SHA
+        run: sed -i "s/?v=dev/?v=${GITHUB_SHA::7}/g" index.html
       - uses: actions/configure-pages@v5
       - uses: actions/upload-pages-artifact@v3
         with:
